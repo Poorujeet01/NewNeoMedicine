@@ -1,0 +1,26 @@
+symptom1,symptom2,symptom3,symptom4,symptom5,disease,medicine,dosage,precautions,description
+fever,headache,body_pain,chills,fatigue,Influenza (Flu),Oseltamivir (Tamiflu),75mg twice daily for 5 days,Rest and drink fluids,A viral infection that attacks the respiratory system
+fever,cough,sore_throat,runny_nose,sneezing,Common Cold,Paracetamol + Antihistamine,500mg every 6 hours,Avoid cold foods and drinks,A mild viral infection of the nose and throat
+chest_pain,shortness_of_breath,fatigue,dizziness,sweating,Cardiac Concern,Aspirin (Emergency),325mg immediately,Seek emergency care immediately,Possible cardiac event - requires immediate medical attention
+headache,nausea,vomiting,sensitivity_to_light,vision_changes,Migraine,Sumatriptan,50mg at onset,Rest in dark room avoid triggers,A neurological condition causing intense throbbing headaches
+fever,rash,joint_pain,muscle_pain,headache,Dengue Fever,Paracetamol,500mg every 6 hours,Avoid NSAIDs and aspirin,A mosquito-borne viral infection
+cough,fever,night_sweats,weight_loss,fatigue,Tuberculosis,Isoniazid + Rifampicin,Daily for 6 months,Complete full course isolation advised,A serious bacterial infection affecting the lungs
+abdominal_pain,nausea,vomiting,diarrhea,fever,Gastroenteritis,ORS + Metronidazole,400mg three times daily,Maintain hydration avoid dairy,Inflammation of the stomach and intestines
+sore_throat,fever,swollen_glands,difficulty_swallowing,fatigue,Strep Throat,Amoxicillin,500mg three times daily for 10 days,Complete full antibiotic course,Bacterial infection of the throat and tonsils
+itching,rash,redness,swelling,hives,Allergic Reaction,Cetirizine + Hydrocortisone,10mg once daily,Identify and avoid allergen,An immune response to a foreign substance
+painful_urination,frequent_urination,cloudy_urine,back_pain,fever,Urinary Tract Infection,Nitrofurantoin,100mg twice daily for 7 days,Drink plenty of water,Bacterial infection in the urinary system
+joint_pain,swelling,stiffness,redness,warmth,Arthritis,Ibuprofen + Physiotherapy,400mg three times daily with food,Avoid strenuous activity,Inflammation of one or more joints
+cough,wheezing,shortness_of_breath,chest_tightness,fatigue,Asthma,Salbutamol Inhaler,2 puffs as needed,Avoid triggers carry inhaler,A condition where airways narrow and swell
+fatigue,frequent_urination,excessive_thirst,blurred_vision,slow_healing,Diabetes (Type 2),Metformin,500mg twice daily with meals,Monitor blood sugar regularly,A metabolic disease affecting blood sugar levels
+high_blood_pressure,headache,dizziness,nosebleed,chest_pain,Hypertension,Amlodipine,5mg once daily,Reduce salt intake and exercise,Persistently elevated blood pressure
+fever,stiff_neck,severe_headache,sensitivity_to_light,vomiting,Meningitis,Ceftriaxone,Emergency IV dose,Seek immediate emergency care,Inflammation of the membranes surrounding brain
+skin_rash,fever,joint_pain,fatigue,hair_loss,Lupus,Hydroxychloroquine,200mg twice daily,Avoid sun exposure,A chronic autoimmune disease
+abdominal_pain,bloating,constipation,diarrhea,gas,Irritable Bowel Syndrome,Mebeverine,135mg three times daily,Manage stress avoid trigger foods,A common digestive disorder
+sneezing,runny_nose,itchy_eyes,nasal_congestion,fatigue,Allergic Rhinitis,Loratadine,10mg once daily,Avoid allergens use air purifier,Inflammation of the nasal passages due to allergens
+chest_pain,cough,fever,difficulty_breathing,fatigue,Pneumonia,Azithromycin,500mg on day 1 then 250mg,Complete full antibiotic course,Infection that inflames air sacs in the lungs
+diarrhea,nausea,vomiting,stomach_cramps,fever,Food Poisoning,ORS + Ciprofloxacin,500mg twice daily for 3 days,Avoid solid food initially,Illness caused by eating contaminated food
+headache,fatigue,pale_skin,shortness_of_breath,cold_hands,Anemia,Iron Supplements + Vitamin C,325mg ferrous sulfate daily,Take with vitamin C avoid tea,A condition where blood lacks enough red blood cells
+skin_yellowing,dark_urine,fatigue,abdominal_pain,nausea,Hepatitis,Rest + Supportive Care,Antiviral if prescribed,Avoid alcohol and fatty foods,Inflammation of the liver often caused by virus
+eye_redness,discharge,itching,swelling,sensitivity_to_light,Conjunctivitis,Chloramphenicol Eye Drops,2 drops 4 times daily,Avoid touching eyes wash hands,Inflammation of the conjunctiva of the eye
+ear_pain,hearing_loss,fever,discharge,headache,Ear Infection,Amoxicillin,500mg three times daily,Keep ear dry avoid cotton buds,Bacterial or viral infection of the ear
+toothache,swelling,fever,bad_breath,sensitivity,Dental Abscess,Metronidazole + Amoxicillin,400mg three times daily,See dentist immediately,A pocket of pus caused by bacterial infection in tooth
